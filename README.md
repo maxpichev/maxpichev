@@ -15,7 +15,7 @@ My main focus areas right now:
 
 * adversary simulation commands
 
-* automation for rule deployment
+* small workflow scripts for rule deployment and testing
 
 Current projects:
 
